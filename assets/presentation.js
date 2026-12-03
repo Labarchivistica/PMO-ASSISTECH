@@ -60,11 +60,11 @@
   }
   function goTo(index){
     if(!Number.isInteger(index)||index<0||index>=formats.length)return;
-    view.index=index;view.page=0;view.zoom=1;view.fit='page';renderFormat();closeSidebar();
+    view.index=index;view.page=0;renderFormat();closeSidebar();
   }
   function goToPage(page){
     if(!Number.isInteger(page)||page<0||page>=current().pages.length)return;
-    view.page=page;view.zoom=1;view.fit='page';renderDocument();
+    view.page=page;renderDocument();
   }
   function open(){
     closeSidebar();
