@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e4032e">
+  <meta name="description" content="Presentación interactiva de los 15 formatos completos de PMO ASSISTECH, con navegación por categorías y descarga para usar sin conexión.">
+  <title>Centro de formatos · PMO ASSISTECH</title>
+  <link rel="icon" href="assets/ud-favicon-2026.png" type="image/png">
+  <link rel="stylesheet" href="assets/ud-2026-fonts.css">
+  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="stylesheet" href="assets/presentation.css">
+  <script src="assets/content.js" defer></script>
+  <script src="assets/presentation-data.js" defer></script>
+  <script src="assets/presentation.js" defer></script>
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <a href="#presentationHome" class="skip-link">Saltar a la presentación</a>
+  <div class="workspace" id="pageWorkspace">
+    <header class="topbar">
+      <div class="topbar-title"><a class="brand" href="#inicio"><img src="assets/ud-digital-2026.png" alt="UDistrital · Universidad Distrital Francisco José de Caldas" width="960" height="289"></a><div class="masthead-caption"><span>Universidad Distrital</span><strong>Centro de formatos</strong></div></div><div class="topbar-actions"><a class="button" href="PMO-ASSISTECH-formatos.zip" download><span data-icon="file"></span><span>Descargar formatos</span></a><span class="offline-label">Versión sin conexión</span></div></header>
+    <main id="inicio">
+      <section class="overview-intro" aria-labelledby="heroTitle"><div><div class="eyebrow muted">CENTRO DOCUMENTAL DEL PROYECTO</div><h1 id="heroTitle">PMO ASSISTECH</h1><p>Fortalecimiento de la alineación estratégica y direccionamiento de proyectos organizacionales.</p></div><div class="project-context"><span>Proyecto aplicado</span><img src="assets/assistech-logo.png" alt="ASSISTECH · Soluciones para la industria"></div></section>
+      <div id="presentationHome">
+        <div id="presentationLayout" class="presentation-layout"><div class="page-menu-bar" id="pageMenuBar" aria-label="Navegación de formatos"><button class="button sidebar-toggle" id="toggleFormats" aria-expanded="false" aria-controls="formatsSidebar"><span data-icon="menu"></span><span id="menuToggleLabel">Mostrar menú</span></button><div class="collection-summary"><span>Documentación del proyecto</span><strong>15 formatos <span aria-hidden="true">/</span> 52 páginas</strong></div></div><button class="sidebar-shade" id="sidebarShade" hidden aria-label="Cerrar menú"></button><aside class="formats-sidebar" id="formatsSidebar" hidden="" aria-label="Menú lateral de formatos"><div class="formats-sidebar-header"><div><h2>Formatos</h2><p>Selecciona una categoría</p></div><button id="closeFormats" aria-label="Ocultar menú lateral">Ocultar menú</button></div><nav id="sidebarFormats" aria-label="Listado de todos los formatos por categoría"></nav></aside><section id="presentationPlayer" class="format-player" aria-label="Presentación de los 15 formatos">
+          <header class="player-header"><div class="player-identity"><div class="player-format-id" id="slideCategory"></div><h2 id="slideTitle"></h2></div><div class="player-header-actions"><button class="button player-expand" id="expandPresentation"><span data-icon="present"></span>Ampliar visor</button><button class="button player-close" id="closePresentation"><span data-icon="close"></span>Cerrar ampliación</button></div></header>
+          <div class="reference-strip"><div><span>Formato de referencia</span><img id="formatBrand" src="assets/09-image2.jpeg" alt="Logos del formato"></div><button id="jumpDiagram" class="button" hidden>Ver diagrama de red</button></div><div class="player-stage">
+            <div class="player-document"><div class="player-view-tools"><label><span class="sr-only">Página o vista del documento</span><select id="slidePageSelect"></select></label><div class="page-navigation"><button id="previousPage" aria-label="Página anterior">Anterior</button><button id="nextPage" aria-label="Página siguiente">Siguiente</button></div><div class="player-zoom"><button id="zoomOut" aria-label="Reducir documento">−</button><button id="fitDocument">Página completa</button><button id="fitWidth">Ancho</button><button id="zoomIn" aria-label="Ampliar documento">+</button></div></div><div class="document-viewport" id="documentViewport" tabindex="0" aria-label="Visor del documento. Usa el zoom y desplázate para leer los detalles."><img id="slideThumb" alt="Página completa del documento original" draggable="false"></div><div class="player-document-caption"><span id="slidePageCount"></span><a id="openDiagram" href="docs/diagrama-red-ruta-critica.pdf" target="_blank" rel="noopener" hidden>Abrir diagrama PDF</a><span id="zoomLabel">100%</span></div></div>
+          </div>
+          <footer class="player-footer"><div class="player-position"><b id="slideCurrent">01</b><span> / 15 formatos</span></div><button class="button player-step" id="previousSlide">Anterior</button><button class="button player-step" id="nextSlide">Siguiente</button></footer>
+          <div class="player-document-actions"><a id="quickPdf" class="text-link" target="_blank" rel="noopener">Abrir PDF</a><a id="quickWord" class="text-link" download>Descargar Word</a><button class="button player-detail" id="slideOpen">Ficha y descargas</button></div></section>
+      </div></div>
+      </main>
+  <footer class="academic-footer" id="academicFooter" aria-label="Materia, equipo y docente">
+ <div class="academic-footer-inner">
+  <section class="footer-course" aria-labelledby="courseLabel"><h2 id="courseLabel">Materia</h2><p class="course-name">Pensamiento Estratégico y Gerencia Global</p><p class="footer-program">Maestría en Gerencia Integral de Proyectos</p><p class="footer-institution">Universidad Distrital Francisco José de Caldas</p></section>
+  <section class="footer-team" aria-labelledby="teamLabel"><h2 id="teamLabel">Equipo de trabajo</h2><ul><li>Yesica Paola Molina Calderón</li><li>Mariana Sofia Ramos Gaitán</li><li>Nelly Tatiana Méndez Bello</li><li>Eduar Fabian Ospina Pérez</li></ul></section>
+  <section class="footer-teacher" aria-labelledby="teacherLabel"><h2 id="teacherLabel">Docente</h2><p class="teacher-name">Beitmantt Geovanni Cárdenas Quintero</p><p class="footer-location">Bogotá, 2026</p></section>
+ </div>
+</footer></div>
+
+  <dialog id="documentDialog" class="document-dialog" aria-labelledby="docTitle">
+    <div class="dialog-header"><div><span class="eyebrow muted" id="docCategory"></span><h2 id="docTitle"></h2></div><button class="icon-btn close-btn" id="closeDoc" aria-label="Cerrar documento"><span data-icon="close"></span></button></div>
+    <div class="dialog-tabs" role="tablist" aria-label="Contenido del formato"><button role="tab" id="tab-ficha" data-tab="ficha" aria-controls="panel-ficha" aria-selected="true">Ficha del formato</button><button role="tab" id="tab-documento" data-tab="documento" aria-controls="panel-documento" aria-selected="false">Vista del documento</button><button role="tab" id="tab-lectura" data-tab="lectura" aria-controls="panel-lectura" aria-selected="false">Lectura de contenido</button></div>
+    <div class="dialog-body"><div id="panel-ficha" class="tab-panel" role="tabpanel" aria-labelledby="tab-ficha"></div><div id="panel-documento" class="tab-panel" role="tabpanel" aria-labelledby="tab-documento" hidden><div class="viewer-toolbar"><span>PDF de consulta</span><a id="openPdf" target="_blank" rel="noopener">Abrir PDF en otra pestaña</a></div><iframe id="pdfFrame" title="Vista PDF del documento"></iframe></div><div id="panel-lectura" class="tab-panel" role="tabpanel" aria-labelledby="tab-lectura" hidden><p class="reader-note">Contenido del archivo Word en una vista adaptable. Las tablas se pueden desplazar horizontalmente.</p><iframe id="readerFrame" title="Lectura del documento"></iframe></div></div>
+    <div class="dialog-footer"><div class="doc-navigation"><button class="button" id="previousDoc">Anterior</button><span id="docPosition"></span><button class="button" id="nextDoc">Siguiente</button></div><div class="download-actions"><a class="button" id="downloadPdf" download>Descargar PDF</a><a class="button dark" id="downloadDocx" download><span data-icon="file"></span>Descargar Word</a></div></div>
+  </dialog>
+
+  <dialog id="presentationDialog" class="presentation-dialog" aria-label="Visor ampliado de formatos"></dialog>
+  </body>
+</html>
